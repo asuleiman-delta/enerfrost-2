@@ -1,0 +1,19 @@
+Enerfrost · Home (Propuesta D)
+
+Contenido
+- index.html   Página
+- support.js   Motor de render (requerido, en la misma carpeta que index.html)
+- assets/      Video del hero (WebM + MP4), fotografías, fondo de cordillera y favicon
+
+Publicación
+Subir la carpeta completa a cualquier hosting estático (Netlify, Vercel, S3, Apache/Nginx). No requiere build.
+Debe servirse por http(s): abrir index.html con doble clic (file://) puede bloquear scripts en algunos navegadores.
+
+Dependencias externas (CDN)
+- Google Fonts: Mulish, IBM Plex Mono
+
+Pendientes de contenido
+- Textos [entre corchetes]: bajadas de soluciones e industrias, teléfonos locales y correo
+- Enlaces reales de menú, botones, redes sociales y políticas (hoy apuntan a # o a secciones de la misma página)
+- Destino del botón "Enviar solicitud" y del botón flotante de chat/WhatsApp
+- Logos de clientes y partners (ocultos hasta la revisión legal)
