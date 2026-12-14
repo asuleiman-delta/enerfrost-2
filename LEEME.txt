@@ -3,17 +3,27 @@ Enerfrost · Home (Propuesta D)
 Contenido
 - index.html   Página
 - support.js   Motor de render (requerido, en la misma carpeta que index.html)
-- assets/      Video del hero (WebM + MP4), fotografías, fondo de cordillera y favicon
+- assets/      Fotografías, fondo de cordillera e ícono de pestaña (favicon.svg)
+
+FALTAN 2 ARCHIVOS (agregar a assets/ antes de publicar)
+- enerfrost-hero.webm
+- enerfrost-hero-d.mp4
+Son los videos del hero. Están en el proyecto de diseño (Todos los archivos del proyecto > assets/)
+y en la carpeta "produccion" anterior (enerfrost-hero.webm). Sin ellos, el hero muestra la foto
+assets/foto-gen-bo.png en lugar del video.
 
 Publicación
 Subir la carpeta completa a cualquier hosting estático (Netlify, Vercel, S3, Apache/Nginx). No requiere build.
-Debe servirse por http(s): abrir index.html con doble clic (file://) puede bloquear scripts en algunos navegadores.
+Debe servirse por http(s); abrir index.html con doble clic (file://) puede bloquear scripts en algunos navegadores.
 
 Dependencias externas (CDN)
 - Google Fonts: Mulish, IBM Plex Mono
 
+Recomendado antes de publicar
+- Las fotos están en PNG de 1,3 a 2,9 MB cada una (unos 12 MB en total). Convertirlas a WebP o JPG
+  reduce mucho el tiempo de carga.
+
 Pendientes de contenido
-- Textos [entre corchetes]: bajadas de soluciones e industrias, teléfonos locales y correo
-- Enlaces reales de menú, botones, redes sociales y políticas (hoy apuntan a # o a secciones de la misma página)
-- Destino del botón "Enviar solicitud" y del botón flotante de chat/WhatsApp
-- Logos de clientes y partners (ocultos hasta la revisión legal)
+- Textos [entre corchetes]: bajadas de soluciones e industrias, [correo] en contacto y pie de página
+- Enlaces reales: menú, botones, redes sociales, políticas, versión EN
+- Botón "Enviar solicitud" (hoy enlaza a #)
